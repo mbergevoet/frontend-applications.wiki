@@ -10,7 +10,7 @@
 
 # React
 
-[:white_square_button: Frameworks](https://github.com/mbergevoet/frontend-applications/wiki/Frameworks)
+[:framed_picture: Frameworks](https://github.com/mbergevoet/frontend-applications/wiki/Frameworks)
 
 [:cyclone: Learning React](https://github.com/mbergevoet/frontend-applications/wiki/Learning-React)
 
