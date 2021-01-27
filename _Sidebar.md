@@ -1,7 +1,3 @@
-
-***
-
-
 # Documentation
 
 [ :house: Home ](https://github.com/mbergevoet/frontend-applications/wiki/Home)
@@ -11,9 +7,6 @@
 [ :hammer_and_wrench: Concept](https://github.com/mbergevoet/frontend-applications/wiki/Concept)
 
 [ :open_book: Daily log](https://github.com/mbergevoet/frontend-data/wiki/Daily-Log)
-
-
-***
 
 # React
 
@@ -25,5 +18,3 @@
 
 [Conslusion]()
 
-
-***
