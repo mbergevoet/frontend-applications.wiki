@@ -7,7 +7,9 @@ All the way down the page I made a list of all the resources I used to make this
 # Create React App
 
 To jumpstart a react project you can using a command called:
-```npx create-react-app```
+```
+npx create-react-app
+```
 This will automaticly create all the necessary files and folder structure to get started with a new react app. <br>
 You start by making components and scripts. Usualy you also have to import a lot of files and features of React.
 
