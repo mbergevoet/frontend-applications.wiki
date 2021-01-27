@@ -47,8 +47,10 @@ React can also render on the server using Node and power mobile apps using React
 - A virtual DOM
 - Long lifecycle due to Facebook
 
-**Cons**
--
+**Pros**
+- High pace of development
+- Lack of conventions
+- Steep learning curve
 
 [source](https://brainhub.eu/blog/pros-and-cons-of-react-js/)
 
