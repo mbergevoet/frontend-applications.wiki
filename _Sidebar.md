@@ -10,11 +10,11 @@
 
 # React
 
-[Frameworks]()
+[Frameworks](https://github.com/mbergevoet/frontend-applications/wiki/Frameworks)
 
-[Learning React]()
+[Learning React](https://github.com/mbergevoet/frontend-applications/wiki/Learning-React)
 
-[D3 and Components in React]()
+[D3 and Components in React](https://github.com/mbergevoet/frontend-applications/wiki/D3-and-Components-in-React)
 
-[Conslusion]()
+[Conclusion](https://github.com/mbergevoet/frontend-applications/wiki/Conclusion)
 
