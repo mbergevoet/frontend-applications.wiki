@@ -12,7 +12,7 @@
 
 [:white_square_button: Frameworks](https://github.com/mbergevoet/frontend-applications/wiki/Frameworks)
 
-[:milky_way: Learning React](https://github.com/mbergevoet/frontend-applications/wiki/Learning-React)
+[:cyclone: Learning React](https://github.com/mbergevoet/frontend-applications/wiki/Learning-React)
 
 [:bar_chart: D3 and Components in React](https://github.com/mbergevoet/frontend-applications/wiki/D3-and-Components-in-React)
 
