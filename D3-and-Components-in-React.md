@@ -1,1 +1,7 @@
-.
+# D3
+
+To integrate D3 into React I made a component which has all the code I previously wrote for Functional Programming and Frontend Data. I put all that code into a function called `createMap()` which I execute using the `useEffect()` hook. In my _App.js_ I put the `<Map />` component inside an svg tag because this function only outputs `<g>` tags which need to be inside an svg tag. I don't use the useState hook to fetch my data from the endpoint. According to other students this is harder to accomplish than with the method I currently use because D3 and React both want to manipualte the DOM which can cause conflicts. The current method is fetching the data in the same function as where the D3 map gets plotted. This method is a bit of a work around because D3 and react both want to manipulate the DOM as I said.
+ 
+# Components
+
+For my React app I haven't used many components. Appart from the map component I have a header component and a controls component for the buttons that control the map so far. I do see the benefit of using components in a large scale project where you also use State to fetch data. But for this use case I don't see the point in having lots of different components.
