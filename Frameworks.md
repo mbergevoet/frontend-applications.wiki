@@ -2,15 +2,16 @@
 
 This course all started with choosing and researching three frameworks to possibly use. <br>
 Those options were; 
-- 🟩 Vue
-- 🟦 React
-- 🟥 Svelte 
+- Vue
+- React
+- Svelte 
 
-## Vue
+## [🟩 Vue](https://vuejs.org/)
 
-## React
 
-## Svelte
+## [🟦 React]()
+
+## [🟥 Svelte](https://svelte.dev/)
 
 # Choosing a framework
 
