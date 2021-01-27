@@ -10,4 +10,4 @@ In my _App.js_ I put the `<Map />` component inside an svg tag because this func
  
 # Components
 
-For my React app I haven't used many components. Appart from the map component I have a `Header.js` component and a controls component for the buttons that control the map so far. I do see the benefit of using components in a large scale project where you also use State to fetch data. But for this use case I don't see the point in having lots of different components. 
+For my React app I haven't used many components. Appart from the map component I have a `Header.js` component and a `Controls.js` component for the buttons that control the map so far. I do see the benefit of using components in a large scale project where you also use State to fetch data. But for this use case I don't see the point in having lots of different components. 
