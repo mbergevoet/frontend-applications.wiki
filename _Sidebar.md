@@ -10,11 +10,11 @@
 
 # React
 
-[Frameworks](https://github.com/mbergevoet/frontend-applications/wiki/Frameworks)
+[:white_square_button: Frameworks](https://github.com/mbergevoet/frontend-applications/wiki/Frameworks)
 
-[Learning React](https://github.com/mbergevoet/frontend-applications/wiki/Learning-React)
+[:milky_way: Learning React](https://github.com/mbergevoet/frontend-applications/wiki/Learning-React)
 
-[D3 and Components in React](https://github.com/mbergevoet/frontend-applications/wiki/D3-and-Components-in-React)
+[:bar_chart: D3 and Components in React](https://github.com/mbergevoet/frontend-applications/wiki/D3-and-Components-in-React)
 
-[Conclusion](https://github.com/mbergevoet/frontend-applications/wiki/Conclusion)
+[:unlock: Conclusion](https://github.com/mbergevoet/frontend-applications/wiki/Conclusion)
 
