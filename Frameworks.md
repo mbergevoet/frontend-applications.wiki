@@ -3,9 +3,14 @@
 This course all started with choosing and researching three frameworks to possibly use. <br>
 Those options were; 
 - 🟩 Vue
-- React
-- Svelte 
+- 🟦 React
+- 🟥 Svelte 
 
+## Vue
+
+## React
+
+## Svelte
 
 # Choosing a framework
 
@@ -18,3 +23,11 @@ You can also write reusable _Components_ which can be rendered by the framework.
 And there is also a thing called _Props_. This makes it possible to pass data to other componets that are higher or lower in the DOM hierarcy. You can also pass through things as functions or variables. This is usefull when you have a button inside a component but you want to access the button to makea onClick event, you can access it through props.
 
 # Resources
+-
+-
+-
+-
+-
+-
+-
+-
