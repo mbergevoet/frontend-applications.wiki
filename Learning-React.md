@@ -6,7 +6,9 @@ All the way down the page I made a list of all the resources I used to make this
 
 # Create React App
 
-To jumpstart a react project you can using a command called `npx create-react-app`. This will automaticly create all the necessary files and folder structure to get started with a new react app. <br>
+To jumpstart a react project you can using a command called:
+```npx create-react-app```
+This will automaticly create all the necessary files and folder structure to get started with a new react app. <br>
 You start by making components and scripts. Usualy you also have to import a lot of files and features of React.
 
 # Adding components
@@ -15,20 +17,24 @@ A basic component looks like this:
 
 ```js
 import React, { useEffect, useRef, useState } from 'react';
+import otherComponent from './components/otherComponent';
+import differentComponent from './components/differentComponent';
 
-function Controls() {
+function basicComponent() {
 
 // Space for useState, useEffect and useRef
 
   return (
-    <div>
-      //content
-    </div>
+    <otherComponent>
+      <div>
+        <differentComponent />
+      </div>
+    </otherComponent>
   );
 }
-export default Controls;
+export default basicComponent;
 ```
-For each component you have to import react again to use things like useState, useEffect and useRef. At the end of every component the whole this is being exported on the last line.
+For each component you have to import react again to use things like useState, useEffect and useRef. It's also possible to  import other components and have that be the wrapper to other elements (as seen with otherComponent in the example above). You can also just simply load them in with a single tag (as seen with differentComponent). At the end of every component the whole this is being exported on the last line. 
 
 # Resources used
 
