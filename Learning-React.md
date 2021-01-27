@@ -4,6 +4,13 @@ To start learning React I began by watching a tutorial of an hour to understand 
 
 All the way down the page I made a list of all the resources I used to make this assignment.
 
+# Create React App
+
+# Adding scripts
+
+# Adding components
+
+
 
 # Resources used
 
