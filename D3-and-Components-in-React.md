@@ -5,8 +5,16 @@ The thing with combining D3 and React is that they both want to manipulate the _
 
 ## The method
 
+**Workaround**
+
 To integrate D3 into React I made a component which has all the code I previously wrote for Functional Programming and Frontend Data. To handle all the D3 code I made a new component called `Map.js`([see component](https://github.com/mbergevoet/frontend-applications/blob/master/react-app-one/src/components/Map.js)). I put all that code into the component and wrapped it in a function called `createMap()`. I execute the function using the `useEffect()` hook. <br>
-In my _App.js_ I put the `<Map />` component inside an svg tag because this function only outputs `<g>` tags which need to be inside an svg tag. I don't use the useState hook to fetch my data from the endpoint because it proved to be more difficult. The current method is fetching the data in the same function as where the D3 map gets plotted. This method is a bit of a work around because D3 and react both want to manipulate the DOM as I said.
+In my _App.js_ I put the `<Map />` component inside an `<svg>` tag because this function only outputs `<g>` tags which needs to be inside an svg tag. I don't use the useState hook to fetch my data from the endpoint because it proved to be more difficult. The current method is fetching the data in the same function as where the D3 map gets plotted. This method is a bit of a work around because D3 and React both want to manipulate the DOM as I said.
+
+**How it should be done**
+
+If I had more time I would have written the code in such a way that React did more things which would make it possible to make the buttons the actually work. I did find articles on how to do this thanks to my peer Giovanni. In this case the code is built more on seperate components. You basicly nest three components inside each other. One that's an Svg, another components that allows you to zoom inside the Svg using d3 zoom and transform. Then inside those components you draw the topojson or regular json map inside the root `App.js` file using a projection and geopath from D3. You basicly loop (with `.map`) over the whole file to draw it. Then you also plot in the dots of your locations from your other json file or fetched data. From there it's possible to make buttons that change those dots based on that you click. I would have wanted to make it work the same as my frontend-data assignment but instead use state to manipulate the data.
+[The article](https://adamcarter.dev/creating-visualizations-with-d3-and-react/)
+
  
 # Components
 
