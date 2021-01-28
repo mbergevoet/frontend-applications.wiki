@@ -8,9 +8,11 @@ Those options were;
 
 # What is a framework?
 
-Instead of using static content and pages like with HTML, a framework is able to dynmicly render data and content by manipulating the dom and using a thing called _State_. State is used to store the data you want to display in your framework. It can be altered and updated by things you do in a framework such as going to another page, clicking a button, filling out a form etc.
-You can also write reusable _Components_ which can be rendered by the framework. With components you splip up the rendering logic and makes for cleaner and better to understand code. You can style components individually to avoid having to use global styles and end up with a lomg css file where things are hard to find.
-And there is also a thing called _Props_. This makes it possible to pass data to other componets that are higher or lower in the DOM hierarcy. You can also pass through things as functions or variables. This is usefull when you have a button inside a component but you want to access the button to makea onClick event, you can access it through props.
+Instead of using static content and pages like with HTML, a framework is able to dynmicly render data and content by manipulating the DOM and using a thing called _State_. State is used to store the data you want to display in your framework. It can be altered and updated by things you do in your framework such as going to another page, clicking a button, filling out a form etc. <br>
+A framework also makes writing complex code easier and makes it so you don't have to work entirely from scratch. There are already ways in the framwork to accomplish certain things. It also allows you to reuse code with _Components_. <br>
+With components you split up the rendering logic which makes for cleaner and better to understand code. You can style components individually inside the component itself to avoid having to use global styles and end up with a long css file where things are hard to find. <br>
+And there is also a thing called _Props_ also known as propperties. This makes it possible to pass data to other componets that are higher or lower in the DOM hierarcy. You can also pass through things as functions or variables. This is usefull when you have a button inside a component but you want to access the button to make an onClick event, you can access it through props. <br>
+[source](https://skillcrush.com/blog/what-is-a-javascript-framework/#whatis)
 
 ## [🟩 Vue](https://vuejs.org/)
 
